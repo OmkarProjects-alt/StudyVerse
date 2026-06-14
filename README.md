@@ -160,6 +160,7 @@ The platform is functional and actively used for experimentation, feature develo
 Omkar Gudappe
 
 GitHub: https://github.com/OmkarProjects-alt
+Live Link: https://study-verse-rose.vercel.app/
 
 ---
 
